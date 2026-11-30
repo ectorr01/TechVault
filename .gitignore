@@ -1,0 +1,27 @@
+# Ambiente virtuale
+.venv/
+venv/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Dati locali: il database e le impostazioni personali non vanno versionati
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+data/config.json
+data/backups/
+
+# Esportazioni
+*.csv
+
+# Editor e sistema operativo
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+
+Agent.md
